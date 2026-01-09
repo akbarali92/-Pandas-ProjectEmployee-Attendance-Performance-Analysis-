@@ -1,0 +1,11 @@
+Employee_ID,Employee_Name,Department,Days_Present,Days_Absent,Performance_Score,Monthly_Salary
+201,Ali,HR,22,2,78,60000
+202,Sara,IT,25,0,90,90000
+203,Ahmed,Finance,20,4,70,80000
+204,Ayesha,IT,26,0,88,95000
+205,Usman,HR,23,1,82,65000
+206,Hina,Finance,21,3,75,78000
+207,Bilal,IT,24,1,85,92000
+208,Noor,HR,22,2,80,62000
+209,Hamza,Finance,20,4,72,81000
+210,Zara,IT,27,0,92,98000
